@@ -115,18 +115,16 @@ l5 = L(5)
 shot(l5, kw("duo", l5) - 0.1, 7, "medium", "day", "whip")
 shot(kw("duo", l5) - 0.1, L(6), 7, "face", "day", "iris", punch=0.06)
 text(kw("duo", l5) - 0.1, L(6) - 0.05, [{"text": "duo", "size": "m"}, {"text": "jawate kosong", "size": "xl", "style": "gold"}], [kw("duo", l5), kw("jawate", l5)], y=100, h=380)
-# 6 · "Pembantu Bahagian Operasi nge Team Sales."
-l6 = L(6)
-graphic(l6, L(7), "flash")
-text(l6, L(7) - 0.03, [{"text": "pembantu bahagian operasi", "size": "m", "style": "gold"}, {"text": "&", "size": "s"}, {"text": "team sales", "size": "l", "style": "gold"}],
-     [l6, kw("nge", l6), kw("team", l6)], y=560, h=640, hide=True)
-# 7 · "Kito cari ore hok rajin, reti tanggungjawab, ado semangat nok belaja nge sedio nok membesar sekali nge kompeni."
-l7 = L(7)
-shot(l7, kw("rajin", l7) - 0.08, 6, "wide", "day", "whip")
-shot(kw("rajin", l7) - 0.08, kw("semangat", l7) - 0.08, 6, "medium", "day")
-shot(kw("semangat", l7) - 0.08, L(8), 6, "face", "day", punch=0.04)
-text(kw("rajin", l7) - 0.08, L(8) - 0.05, [{"text": "rajin", "size": "m", "style": "gold"}, {"text": "reti tanggungjawab", "size": "m"}, {"text": "semangat nok belaja", "size": "m", "style": "gold"}, {"text": "membesar sekali", "size": "m"}],
-     [kw("rajin", l7), kw("reti", l7), kw("semangat", l7), kw("membesar", l7)], y=110, h=600)
+# 6–7 · "Pembantu Bahagian Operasi nge Team Sales. Kito cari ore hok rajin, reti tanggungjawab, ado semangat nok belaja …"
+#   the job cards come IN the story (heard + read together) instead of after it — keeps the video short
+l6, l7 = L(6), L(7)
+JOBS, JOBS_END = l6, kw("semangat", l7) - 0.08
+graphic(JOBS, JOBS_END, "flash")
+layers.append({"id": "jobs", "from": round(JOBS, 3), "dur": round(JOBS_END - JOBS, 3), "kind": "jobs", "props": {"confirmed": True, "big": True, "at": [0.1, round(kw("team", l6) - l6, 2)], "jobs": [
+  {"title": "PEMBANTU OPERASI", "points": ["Gaji RM50 – RM60 sehari", "7:30 pagi – 2:30 petang", "Lelaki · umur 20–35", "Lesen kereta atau motosikal", "Sediakan barang & penghantaran sekitar Tumpat"]},
+  {"title": "TEAM SALES", "points": ["Gaji basic + komisen setiap bulan", "Utamakan calon berpengalaman", "Cari pelanggan baharu & tingkatkan jualan"]}]}})
+shot(JOBS_END, L(8), 6, "face", "day", "whip", punch=0.04)
+text(JOBS_END, L(8) - 0.05, [{"text": "semangat nok belaja", "size": "m", "style": "gold"}, {"text": "membesar sekali", "size": "m"}], [kw("semangat", l7), kw("membesar", l7)], y=110, h=420)
 # 8 · "Bagi Ayoh Mad, ni buke setakat cari make jah. Tapi pelue nok pakat bina bendo hok lebih besa."
 l8 = L(8)
 graphic(l8, kw("tapi", l8) - 0.05, "whip")
@@ -135,22 +133,18 @@ shot(kw("tapi", l8) - 0.05, L(9), 8, "medium", "day", "zoom")
 text(kw("pakat", l8) - 0.05, L(9) - 0.05, [{"text": "pakat bina bendo", "size": "s"}, {"text": "lebih besa", "size": "xl", "style": "gold"}], [kw("pakat", l8), kw("lebih", l8)])
 # 9 · "Kalu demo berminat nok tumpe sekaki dale perjalane ni, roger kito kat WhatsApp nombor 016-723 7170."
 l9 = L(9)
-shot(l9, kw("roger", l9) - 0.08, 8, "face", "day", punch=0.04)
-graphic(kw("roger", l9) - 0.08, L(10), "flash")
-text(kw("roger", l9) - 0.08, L(10) - 0.03, [{"text": "whatsapp", "size": "m"}, {"text": "016-723 7170", "size": "l", "style": "gold"}], [kw("whatsapp", l9), kw("016", l9)], y=560, h=640, hide=True)
-# 10 · "Ya Pakcik Frozen — kito maju samo-samo."
+shot(l9, kw("tumpe", l9) - 0.08, 8, "face", "day", punch=0.04)
+shot(kw("tumpe", l9) - 0.08, kw("roger", l9) - 0.08, 8, "wide", "day")
+shot(kw("roger", l9) - 0.08, kw("whatsapp", l9) - 0.1, 7, "face", "day", "zoom", punch=0.05)   # "roger kito" → pointing at the viewer
+graphic(kw("whatsapp", l9) - 0.1, L(10) - 0.05, "flash")
+text(kw("whatsapp", l9) - 0.1, L(10) - 0.08, [{"text": "whatsapp", "size": "m"}, {"text": "016-723 7170", "size": "l", "style": "gold"}], [kw("whatsapp", l9), kw("016", l9)], y=560, h=640, hide=True)
+# 10 · "Ya Pakcik Frozen — kito maju samo-samo."  → end card under the line itself
 l10 = L(10)
-shot(l10, VO_END + 0.3, 8, "wide", "day", "whip")
-text(l10, VO_END + 0.25, [{"text": "Ya Pakcik Frozen", "size": "s"}, {"text": "kito maju samo-samo", "size": "l", "style": "gold"}], [l10, kw("kito", l10)])
-# KAD JAWATAN (poster facts only — Team Sales salary is not stated, so not shown) + WHATSAPP
-JOBS, END = VO_END + 0.3, VO_END + 5.6
-graphic(JOBS, END, "flash"); graphic(END, END + 2.8)
-layers.append({"id": "jobs", "from": round(JOBS, 3), "dur": round(END - JOBS, 3), "kind": "jobs", "props": {"confirmed": True, "big": True, "at": [0.15, 0.9], "jobs": [
-  {"title": "PEMBANTU OPERASI", "points": ["Gaji RM50 – RM60 sehari", "7:30 pagi – 2:30 petang", "Lelaki · umur 20–35", "Lesen kereta atau motosikal", "Sediakan barang & penghantaran sekitar Tumpat"]},
-  {"title": "TEAM SALES", "points": ["Gaji basic + komisen setiap bulan", "Utamakan calon berpengalaman", "Cari pelanggan baharu & tingkatkan jualan"]}]}})
-layers.append({"id": "end", "from": round(END, 3), "dur": 2.8, "kind": "endcard-placeholder", "props": {"wordmark": True, "headline": "KITO MAJU SAMO-SAMO", "apply": "WhatsApp 016-723 7170"}})
-cues += [{"sfx": "riser", "at": round(JOBS - 1.6, 2), "volume": 0.25}, {"sfx": "ding", "at": round(END + 0.4, 2), "volume": 0.35}]
-DUR = round(END + 2.8, 2)
+END = l10 - 0.05
+graphic(END, VO_END + 2.0, "flash")
+layers.append({"id": "end", "from": round(END, 3), "dur": round(VO_END + 2.0 - END, 3), "kind": "endcard-placeholder", "props": {"wordmark": True, "headline": "KITO MAJU SAMO-SAMO", "apply": "WhatsApp 016-723 7170"}})
+cues += [{"sfx": "riser", "at": round(max(0, JOBS - 1.2), 2), "volume": 0.22}, {"sfx": "ding", "at": round(END + 0.4, 2), "volume": 0.35}]
+DUR = round(VO_END + 2.0, 2)
 props = {"title": "recruitment-01 v4", "duration": DUR, "master": "characters/ayoh-mad/00-master/master-cutout.png", "labels": False,
          "tag": "PREVIEW v4 · TANPA SUARA (tunggu VO Kelantan)" if GUIDE else "PREVIEW v4 · BUKAN FINAL",
          "vo": {"src": VO_SRC, "at": 0.0}, "music": {"src": "music/recruitment-01-perjalanan.mp3", "volume": 0.55 if GUIDE else 0.5, "duckTo": 0.55 if GUIDE else 0.32},

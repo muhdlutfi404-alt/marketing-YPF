@@ -1,0 +1,920 @@
+[
+ {
+  "text": "Pernah",
+  "start": 0.4,
+  "end": 0.789,
+  "line": 0
+ },
+ {
+  "text": "dok",
+  "start": 0.789,
+  "end": 0.936,
+  "line": 0
+ },
+ {
+  "text": "kito",
+  "start": 0.949,
+  "end": 1.109,
+  "line": 0
+ },
+ {
+  "text": "mikir,",
+  "start": 1.109,
+  "end": 1.609,
+  "line": 0
+ },
+ {
+  "text": "setaro",
+  "start": 1.609,
+  "end": 2.33,
+  "line": 0
+ },
+ {
+  "text": "mano",
+  "start": 2.33,
+  "end": 2.59,
+  "line": 0
+ },
+ {
+  "text": "bisnes",
+  "start": 2.59,
+  "end": 3.13,
+  "line": 0
+ },
+ {
+  "text": "ni",
+  "start": 3.13,
+  "end": 3.259,
+  "line": 0
+ },
+ {
+  "text": "bulih",
+  "start": 3.27,
+  "end": 3.55,
+  "line": 0
+ },
+ {
+  "text": "gi",
+  "start": 3.55,
+  "end": 3.81,
+  "line": 0
+ },
+ {
+  "text": "kalu",
+  "start": 3.81,
+  "end": 4.322,
+  "line": 0
+ },
+ {
+  "text": "pakat",
+  "start": 4.322,
+  "end": 4.948,
+  "line": 0
+ },
+ {
+  "text": "buat",
+  "start": 5.002,
+  "end": 5.202,
+  "line": 0
+ },
+ {
+  "text": "sapa",
+  "start": 5.202,
+  "end": 5.242,
+  "line": 0
+ },
+ {
+  "text": "sorang?",
+  "start": 5.242,
+  "end": 5.502,
+  "line": 0
+ },
+ {
+  "text": "Adolah",
+  "start": 6.291,
+  "end": 6.539,
+  "line": 1
+ },
+ {
+  "text": "satu",
+  "start": 6.539,
+  "end": 6.719,
+  "line": 1
+ },
+ {
+  "text": "bendo",
+  "start": 6.719,
+  "end": 7.119,
+  "line": 1
+ },
+ {
+  "text": "hok",
+  "start": 7.119,
+  "end": 7.162,
+  "line": 1
+ },
+ {
+  "text": "Ayoh",
+  "start": 7.162,
+  "end": 7.219,
+  "line": 1
+ },
+ {
+  "text": "Mad",
+  "start": 7.219,
+  "end": 7.439,
+  "line": 1
+ },
+ {
+  "text": "belaja",
+  "start": 7.439,
+  "end": 7.879,
+  "line": 1
+ },
+ {
+  "text": "sepanjang",
+  "start": 7.879,
+  "end": 8.282,
+  "line": 1
+ },
+ {
+  "text": "dok",
+  "start": 8.282,
+  "end": 8.576,
+  "line": 1
+ },
+ {
+  "text": "bina",
+  "start": 8.602,
+  "end": 8.762,
+  "line": 1
+ },
+ {
+  "text": "Ya",
+  "start": 8.762,
+  "end": 8.962,
+  "line": 1
+ },
+ {
+  "text": "Pakcik",
+  "start": 8.962,
+  "end": 9.262,
+  "line": 1
+ },
+ {
+  "text": "Frozen…",
+  "start": 9.262,
+  "end": 9.482,
+  "line": 1
+ },
+ {
+  "text": "kito",
+  "start": 10.205,
+  "end": 10.29,
+  "line": 1
+ },
+ {
+  "text": "dok",
+  "start": 10.29,
+  "end": 10.529,
+  "line": 1
+ },
+ {
+  "text": "leh",
+  "start": 10.55,
+  "end": 10.73,
+  "line": 1
+ },
+ {
+  "text": "buat",
+  "start": 10.87,
+  "end": 11.11,
+  "line": 1
+ },
+ {
+  "text": "sapa",
+  "start": 11.11,
+  "end": 11.39,
+  "line": 1
+ },
+ {
+  "text": "abih",
+  "start": 11.39,
+  "end": 11.77,
+  "line": 1
+ },
+ {
+  "text": "sorang",
+  "start": 11.978,
+  "end": 12.338,
+  "line": 1
+ },
+ {
+  "text": "diri.",
+  "start": 12.338,
+  "end": 12.518,
+  "line": 1
+ },
+ {
+  "text": "Dari",
+  "start": 13.887,
+  "end": 14.208,
+  "line": 2
+ },
+ {
+  "text": "bab",
+  "start": 14.208,
+  "end": 14.611,
+  "line": 2
+ },
+ {
+  "text": "jago",
+  "start": 14.611,
+  "end": 14.891,
+  "line": 2
+ },
+ {
+  "text": "stok,",
+  "start": 14.891,
+  "end": 15.471,
+  "line": 2
+ },
+ {
+  "text": "laye",
+  "start": 15.511,
+  "end": 15.906,
+  "line": 2
+ },
+ {
+  "text": "ore",
+  "start": 15.906,
+  "end": 16.106,
+  "line": 2
+ },
+ {
+  "text": "beli,",
+  "start": 16.106,
+  "end": 16.786,
+  "line": 2
+ },
+ {
+  "text": "atur",
+  "start": 16.786,
+  "end": 17.407,
+  "line": 2
+ },
+ {
+  "text": "hanta",
+  "start": 17.407,
+  "end": 17.647,
+  "line": 2
+ },
+ {
+  "text": "bare",
+  "start": 17.647,
+  "end": 18.547,
+  "line": 2
+ },
+ {
+  "text": "sapa",
+  "start": 18.607,
+  "end": 19.151,
+  "line": 2
+ },
+ {
+  "text": "ko",
+  "start": 19.151,
+  "end": 19.311,
+  "line": 2
+ },
+ {
+  "text": "cari",
+  "start": 19.311,
+  "end": 19.571,
+  "line": 2
+ },
+ {
+  "text": "pelangge",
+  "start": 19.571,
+  "end": 19.791,
+  "line": 2
+ },
+ {
+  "text": "baru,",
+  "start": 19.791,
+  "end": 20.131,
+  "line": 2
+ },
+ {
+  "text": "semo",
+  "start": 20.131,
+  "end": 20.739,
+  "line": 2
+ },
+ {
+  "text": "tu",
+  "start": 20.739,
+  "end": 20.939,
+  "line": 2
+ },
+ {
+  "text": "nok",
+  "start": 20.939,
+  "end": 21.119,
+  "line": 2
+ },
+ {
+  "text": "ko",
+  "start": 21.119,
+  "end": 21.279,
+  "line": 2
+ },
+ {
+  "text": "maso,",
+  "start": 21.279,
+  "end": 21.559,
+  "line": 2
+ },
+ {
+  "text": "tenago",
+  "start": 21.559,
+  "end": 22.535,
+  "line": 2
+ },
+ {
+  "text": "nge",
+  "start": 22.535,
+  "end": 22.575,
+  "line": 2
+ },
+ {
+  "text": "komitmen.",
+  "start": 22.575,
+  "end": 23.675,
+  "line": 2
+ },
+ {
+  "text": "Ayoh",
+  "start": 23.675,
+  "end": 24.244,
+  "line": 3
+ },
+ {
+  "text": "Mad",
+  "start": 24.244,
+  "end": 24.384,
+  "line": 3
+ },
+ {
+  "text": "yakin,",
+  "start": 24.384,
+  "end": 24.744,
+  "line": 3
+ },
+ {
+  "text": "kalu",
+  "start": 24.744,
+  "end": 25.37,
+  "line": 3
+ },
+ {
+  "text": "nok",
+  "start": 25.37,
+  "end": 25.51,
+  "line": 3
+ },
+ {
+  "text": "bawak",
+  "start": 25.51,
+  "end": 25.63,
+  "line": 3
+ },
+ {
+  "text": "bisnes",
+  "start": 25.63,
+  "end": 26.03,
+  "line": 3
+ },
+ {
+  "text": "ni",
+  "start": 26.03,
+  "end": 26.19,
+  "line": 3
+ },
+ {
+  "text": "gi",
+  "start": 26.19,
+  "end": 26.45,
+  "line": 3
+ },
+ {
+  "text": "jauh",
+  "start": 26.45,
+  "end": 26.67,
+  "line": 3
+ },
+ {
+  "text": "lagi,",
+  "start": 26.67,
+  "end": 26.87,
+  "line": 3
+ },
+ {
+  "text": "kito",
+  "start": 26.87,
+  "end": 27.498,
+  "line": 3
+ },
+ {
+  "text": "keno",
+  "start": 27.498,
+  "end": 27.758,
+  "line": 3
+ },
+ {
+  "text": "ado",
+  "start": 27.758,
+  "end": 27.878,
+  "line": 3
+ },
+ {
+  "text": "satu",
+  "start": 27.878,
+  "end": 28.038,
+  "line": 3
+ },
+ {
+  "text": "tim",
+  "start": 28.038,
+  "end": 28.478,
+  "line": 3
+ },
+ {
+  "text": "hok",
+  "start": 28.478,
+  "end": 28.588,
+  "line": 3
+ },
+ {
+  "text": "kuat.",
+  "start": 28.598,
+  "end": 28.978,
+  "line": 3
+ },
+ {
+  "text": "Pasal",
+  "start": 28.978,
+  "end": 29.36,
+  "line": 4
+ },
+ {
+  "text": "tu",
+  "start": 29.36,
+  "end": 29.64,
+  "line": 4
+ },
+ {
+  "text": "la,",
+  "start": 29.64,
+  "end": 30.0,
+  "line": 4
+ },
+ {
+  "text": "la",
+  "start": 30.0,
+  "end": 30.531,
+  "line": 4
+ },
+ {
+  "text": "ni",
+  "start": 30.531,
+  "end": 30.571,
+  "line": 4
+ },
+ {
+  "text": "Ya",
+  "start": 30.571,
+  "end": 30.611,
+  "line": 4
+ },
+ {
+  "text": "Pakcik",
+  "start": 30.611,
+  "end": 31.011,
+  "line": 4
+ },
+ {
+  "text": "Frozen",
+  "start": 31.011,
+  "end": 31.331,
+  "line": 4
+ },
+ {
+  "text": "bukok",
+  "start": 31.331,
+  "end": 31.751,
+  "line": 4
+ },
+ {
+  "text": "duo",
+  "start": 31.751,
+  "end": 31.911,
+  "line": 4
+ },
+ {
+  "text": "jawate",
+  "start": 31.911,
+  "end": 32.291,
+  "line": 4
+ },
+ {
+  "text": "kosong:",
+  "start": 32.291,
+  "end": 32.911,
+  "line": 4
+ },
+ {
+  "text": "Pembantu",
+  "start": 32.911,
+  "end": 33.718,
+  "line": 5
+ },
+ {
+  "text": "Bahagian",
+  "start": 33.718,
+  "end": 34.138,
+  "line": 5
+ },
+ {
+  "text": "Operasi",
+  "start": 34.138,
+  "end": 34.738,
+  "line": 5
+ },
+ {
+  "text": "nge",
+  "start": 34.738,
+  "end": 35.158,
+  "line": 5
+ },
+ {
+  "text": "Team",
+  "start": 35.158,
+  "end": 35.418,
+  "line": 5
+ },
+ {
+  "text": "Sales.",
+  "start": 35.418,
+  "end": 35.558,
+  "line": 5
+ },
+ {
+  "text": "Kito",
+  "start": 35.558,
+  "end": 36.212,
+  "line": 6
+ },
+ {
+  "text": "cari",
+  "start": 36.212,
+  "end": 36.592,
+  "line": 6
+ },
+ {
+  "text": "ore",
+  "start": 36.592,
+  "end": 36.732,
+  "line": 6
+ },
+ {
+  "text": "hok",
+  "start": 36.732,
+  "end": 36.879,
+  "line": 6
+ },
+ {
+  "text": "rajin,",
+  "start": 36.892,
+  "end": 37.412,
+  "line": 6
+ },
+ {
+  "text": "reti",
+  "start": 37.412,
+  "end": 38.221,
+  "line": 6
+ },
+ {
+  "text": "tanggungjawab,",
+  "start": 38.221,
+  "end": 38.821,
+  "line": 6
+ },
+ {
+  "text": "ado",
+  "start": 38.821,
+  "end": 39.23,
+  "line": 6
+ },
+ {
+  "text": "semangat",
+  "start": 39.23,
+  "end": 39.87,
+  "line": 6
+ },
+ {
+  "text": "nok",
+  "start": 39.87,
+  "end": 39.97,
+  "line": 6
+ },
+ {
+  "text": "belaja",
+  "start": 39.97,
+  "end": 40.49,
+  "line": 6
+ },
+ {
+  "text": "nge",
+  "start": 40.49,
+  "end": 40.83,
+  "line": 6
+ },
+ {
+  "text": "sedio",
+  "start": 40.83,
+  "end": 41.17,
+  "line": 6
+ },
+ {
+  "text": "nok",
+  "start": 41.17,
+  "end": 41.41,
+  "line": 6
+ },
+ {
+  "text": "membesar",
+  "start": 41.41,
+  "end": 42.03,
+  "line": 6
+ },
+ {
+  "text": "sekali",
+  "start": 42.03,
+  "end": 42.528,
+  "line": 6
+ },
+ {
+  "text": "nge",
+  "start": 42.528,
+  "end": 42.628,
+  "line": 6
+ },
+ {
+  "text": "kompeni.",
+  "start": 42.628,
+  "end": 42.928,
+  "line": 6
+ },
+ {
+  "text": "Bagi",
+  "start": 42.928,
+  "end": 43.678,
+  "line": 7
+ },
+ {
+  "text": "Ayoh",
+  "start": 43.678,
+  "end": 43.818,
+  "line": 7
+ },
+ {
+  "text": "Mad,",
+  "start": 43.818,
+  "end": 44.078,
+  "line": 7
+ },
+ {
+  "text": "ni",
+  "start": 44.078,
+  "end": 44.523,
+  "line": 7
+ },
+ {
+  "text": "buke",
+  "start": 44.523,
+  "end": 44.803,
+  "line": 7
+ },
+ {
+  "text": "setakat",
+  "start": 44.803,
+  "end": 45.263,
+  "line": 7
+ },
+ {
+  "text": "cari",
+  "start": 45.263,
+  "end": 45.603,
+  "line": 7
+ },
+ {
+  "text": "make",
+  "start": 45.603,
+  "end": 45.883,
+  "line": 7
+ },
+ {
+  "text": "jah.",
+  "start": 45.883,
+  "end": 46.083,
+  "line": 7
+ },
+ {
+  "text": "Tapi",
+  "start": 46.083,
+  "end": 46.525,
+  "line": 7
+ },
+ {
+  "text": "pelue",
+  "start": 46.525,
+  "end": 47.145,
+  "line": 7
+ },
+ {
+  "text": "nok",
+  "start": 47.145,
+  "end": 47.305,
+  "line": 7
+ },
+ {
+  "text": "pakat",
+  "start": 47.305,
+  "end": 47.345,
+  "line": 7
+ },
+ {
+  "text": "bina",
+  "start": 47.345,
+  "end": 47.665,
+  "line": 7
+ },
+ {
+  "text": "bendo",
+  "start": 47.665,
+  "end": 48.435,
+  "line": 7
+ },
+ {
+  "text": "hok",
+  "start": 48.435,
+  "end": 48.555,
+  "line": 7
+ },
+ {
+  "text": "lebih",
+  "start": 48.555,
+  "end": 48.775,
+  "line": 7
+ },
+ {
+  "text": "besa.",
+  "start": 48.775,
+  "end": 49.135,
+  "line": 7
+ },
+ {
+  "text": "Kalu",
+  "start": 49.135,
+  "end": 49.729,
+  "line": 8
+ },
+ {
+  "text": "demo",
+  "start": 49.729,
+  "end": 49.968,
+  "line": 8
+ },
+ {
+  "text": "berminat",
+  "start": 49.989,
+  "end": 50.329,
+  "line": 8
+ },
+ {
+  "text": "nok",
+  "start": 50.329,
+  "end": 50.469,
+  "line": 8
+ },
+ {
+  "text": "tumpe",
+  "start": 50.469,
+  "end": 50.869,
+  "line": 8
+ },
+ {
+  "text": "sekaki",
+  "start": 50.869,
+  "end": 51.309,
+  "line": 8
+ },
+ {
+  "text": "dale",
+  "start": 51.309,
+  "end": 51.469,
+  "line": 8
+ },
+ {
+  "text": "perjalane",
+  "start": 51.469,
+  "end": 51.969,
+  "line": 8
+ },
+ {
+  "text": "ni,",
+  "start": 51.969,
+  "end": 52.189,
+  "line": 8
+ },
+ {
+  "text": "roger",
+  "start": 52.289,
+  "end": 52.948,
+  "line": 8
+ },
+ {
+  "text": "kito",
+  "start": 52.948,
+  "end": 53.208,
+  "line": 8
+ },
+ {
+  "text": "kat",
+  "start": 53.208,
+  "end": 53.41,
+  "line": 8
+ },
+ {
+  "text": "WhatsApp",
+  "start": 53.428,
+  "end": 54.028,
+  "line": 8
+ },
+ {
+  "text": "nombor",
+  "start": 54.028,
+  "end": 54.694,
+  "line": 8
+ },
+ {
+  "text": "016-723",
+  "start": 54.752,
+  "end": 55.832,
+  "line": 8
+ },
+ {
+  "text": "7170.",
+  "start": 55.832,
+  "end": 56.892,
+  "line": 8
+ },
+ {
+  "text": "Ya",
+  "start": 57.606,
+  "end": 58.436,
+  "line": 9
+ },
+ {
+  "text": "Pakcik",
+  "start": 58.436,
+  "end": 58.836,
+  "line": 9
+ },
+ {
+  "text": "Frozen",
+  "start": 58.836,
+  "end": 59.036,
+  "line": 9
+ },
+ {
+  "text": "kito",
+  "start": 59.356,
+  "end": 59.636,
+  "line": 9
+ },
+ {
+  "text": "maju",
+  "start": 59.636,
+  "end": 60.076,
+  "line": 9
+ },
+ {
+  "text": "samo-samo.",
+  "start": 60.076,
+  "end": 60.296,
+  "line": 9
+ }
+]
