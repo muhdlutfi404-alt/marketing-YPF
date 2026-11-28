@@ -21,6 +21,7 @@ export const SFX = {
   box: "sfx/box.mp3",
   ding: "sfx/ding.mp3",
   shimmer: "sfx/shimmer.mp3",
+  buzz: "sfx/buzz.mp3",
 } as const;
 
 export const MUSIC = {

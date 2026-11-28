@@ -45,4 +45,8 @@ echo "→ shimmer (shine sweep on headline words)"
 $FF -f lavfi -i "aevalsrc='0.18*sin(2*PI*(2400+1800*t)*t)*sin(PI*t/0.6)':d=0.6:s=44100" \
   -af "aecho=0.7:0.5:60:0.3,highpass=f=1200,volume=8,alimiter=limit=0.9" $ENC "$SFX/shimmer.mp3"
 
+echo "→ buzz (phone vibrating twice on a table)"
+$FF -f lavfi -i "aevalsrc='0.5*sgn(sin(2*PI*165*t))*(0.6+0.4*sin(2*PI*28*t))*(lt(t,0.32)+gt(t,0.48)*lt(t,0.8))':d=0.9:s=44100" \
+  -af "lowpass=f=1400,highpass=f=90,volume=0.9,afade=t=out:st=0.78:d=0.08,alimiter=limit=0.9" $ENC "$SFX/buzz.mp3"
+
 echo "✓ food & UI SFX ready:"; ls -lh "$SFX"
