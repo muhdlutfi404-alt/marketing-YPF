@@ -78,11 +78,14 @@ l2 = L(2)
 shot(0, kw("setaro") - 0.05, 4, "face", "night", punch=0.07)
 shot(kw("setaro") - 0.05, kw("kalu") - 0.05, 4, "medium", "night")
 shot(kw("kalu") - 0.05, l2, 4, "hands", "night", "zoom")
-# the whole question is on screen within 1 s (read before it is heard), "SORANG?" lands last
-text(0.0, l2 - 0.05, [{"text": "jawatan kosong", "size": "m", "style": "gold"}, {"text": "bisnes ni bulih gi", "size": "m"}, {"text": "setaro mano", "size": "m"},
+# "JAWATAN KOSONG" stands alone at the top from frame 0 (owner: seen first, clear gap below it);
+# the question follows half a second later and is fully on screen by ~1.3 s, "SORANG?" lands last
+text(0.0, l2 - 0.05, [{"text": "bisnes ni bulih gi", "size": "m"}, {"text": "setaro mano", "size": "m"},
                       {"text": "kalu buat", "size": "s"}, {"text": "sorang?", "size": "xl", "style": "gold"}],
-     [0.0, 0.12, 0.3, 0.75, 0.95], y=60, h=700, hide=True)
+     [0.55, 0.7, 1.05, 1.25], y=320, h=540, hide=True)
 layers[-1]["props"].update(scale=1.25, backdrop=True)
+text(0.0, l2 - 0.05, [{"text": "jawatan kosong", "size": "m", "style": "gold"}], [0.0], y=90, h=170, hide=True)   # drawn above the dark band
+layers[-1]["props"].update(scale=1.25)
 cues += [{"sfx": "buzz", "at": 0.05, "volume": 0.55}, {"sfx": "buzz", "at": 1.6, "volume": 0.4}]
 # 2 · "Adolah satu bendo hok Ayoh Mad belaja sepanjang dok bina Ya Pakcik Frozen… kito dok leh buat sapa abih sorang diri."
 GRADE_NOW[0] = "flashback"
