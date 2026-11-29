@@ -79,7 +79,7 @@ shot(0, kw("setaro") - 0.05, 4, "face", "night", punch=0.07)
 shot(kw("setaro") - 0.05, kw("kalu") - 0.05, 4, "medium", "night")
 shot(kw("kalu") - 0.05, l2, 4, "hands", "night", "zoom")
 # the whole question is on screen within 1 s (read before it is heard), "SORANG?" lands last
-text(0.0, l2 - 0.05, [{"text": "jawatan kosong", "size": "s", "style": "gold"}, {"text": "bisnes ni bulih gi", "size": "m"}, {"text": "setaro mano", "size": "m"},
+text(0.0, l2 - 0.05, [{"text": "jawatan kosong", "size": "m", "style": "gold"}, {"text": "bisnes ni bulih gi", "size": "m"}, {"text": "setaro mano", "size": "m"},
                       {"text": "kalu buat", "size": "s"}, {"text": "sorang?", "size": "xl", "style": "gold"}],
      [0.0, 0.12, 0.3, 0.75, 0.95], y=60, h=700, hide=True)
 layers[-1]["props"].update(scale=1.25, backdrop=True)
