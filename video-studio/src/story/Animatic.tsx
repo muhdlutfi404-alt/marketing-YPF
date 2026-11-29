@@ -391,7 +391,9 @@ export const Animatic: React.FC<AnimaticProps> = (p) => {
         </Sequence>
       ))}
       <StoryCaptions pages={pages} style={style} variant="bold" uppercase position={0.72} wordGap="0.45em" hiddenRanges={hideCaps} emphasis={p.emphasis ?? {}} />
-      <div style={{ position: "absolute", top: 70, right: 40, fontFamily: FONT_STACKS.montserrat, fontWeight: 900, fontSize: 24, color: "#fff", background: "rgba(6,24,47,0.75)", padding: "6px 14px", borderRadius: 10, letterSpacing: 2 }}>{p.tag ?? "ANIMATIC · DRAF"}</div>
+      {p.tag === "" ? null /* final export: no draft badge */ : (
+        <div style={{ position: "absolute", top: 70, right: 40, fontFamily: FONT_STACKS.montserrat, fontWeight: 900, fontSize: 24, color: "#fff", background: "rgba(6,24,47,0.75)", padding: "6px 14px", borderRadius: 10, letterSpacing: 2 }}>{p.tag ?? "ANIMATIC · DRAF"}</div>
+      )}
       <Sequence from={voFrom} name="voice-over" layout="none">
         <Audio src={resolveMedia(p.vo.src)} />
       </Sequence>

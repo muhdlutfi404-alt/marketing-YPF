@@ -149,7 +149,7 @@ layers.append({"id": "end", "from": round(END, 3), "dur": round(VO_END + 2.0 - E
 cues += [{"sfx": "riser", "at": round(max(0, JOBS - 1.2), 2), "volume": 0.22}, {"sfx": "ding", "at": round(END + 0.4, 2), "volume": 0.35}]
 DUR = round(VO_END + 2.0, 2)
 props = {"title": "recruitment-01 v4", "duration": DUR, "master": "characters/ayoh-mad/00-master/master-cutout.png", "labels": False,
-         "tag": "PREVIEW v4 · TANPA SUARA (tunggu VO Kelantan)" if GUIDE else "PREVIEW v4 · BUKAN FINAL",
+         "tag": "PREVIEW v4 · TANPA SUARA (tunggu VO Kelantan)" if GUIDE else ("" if "--final" in sys.argv else "PREVIEW v4 · BUKAN FINAL"),   # --final only after owner approval
          "vo": {"src": VO_SRC, "at": 0.0}, "music": {"src": "music/recruitment-01-perjalanan.mp3", "volume": 0.55 if GUIDE else 0.5, "duckTo": 0.55 if GUIDE else 0.32},
          "words": [{k: w[k] for k in ("text", "start", "end")} for w in words], "scenes": scenes, "layers": layers, "cues": cues,
          "emphasis": {"sorang": "big", "komitmen": "big", "kuat": "big", "kosong": "big", "samo-samo": "script"}}
